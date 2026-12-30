@@ -34,15 +34,15 @@ The original design and concept are Phil's. This repository is my own build of i
 | Layer | Purpose | Image |
 |---|---|---|
 | Layer 1 (Top) | Components and signal routing | ![Top](docs/Layer_1.png) |
-| Layer 2 | [Ground plane] | ![Layer 2](docs/Layer_2.png) |
-| Layer 3 | [Ground plane] | ![Layer 3](docs/Layer_3.png) |
+| Layer 2 | Ground plane | ![Layer 2](docs/Layer_2.png) |
+| Layer 3 | Ground plane | ![Layer 3](docs/Layer_3.png) |
 | Layer 4 (Bottom) | Power routing and signals | ![Bottom](docs/Layer_4.png) |
 
 ## Design Notes
 
 - **4-layer stackup:** The dedicated ground planes give a solid return path for USB and the MCU, and leaves the top layer free for routing.
-- **MCU choice:** Chosen due to its strong power and fair price.
-- **Decoupling:** The Decoupling Capacitors sit near the MCU Power Pins
+- **MCU choice:** The STM32F411CEU6 was chosen due to its strong power and fair price.
+- **Decoupling:** The Decoupling Capacitors sit near the MCU Power Pins.
 - **Thermal pad:** The QFN exposed pad is connected to ground with a 5x5 grid of thermal vias. This improves heat dissipation and gives a low-impedance ground connection.
 - **Mounting holes:** Four corner holes for mounting.
 
@@ -68,12 +68,12 @@ These violations are negligible due to internal design in the IMU Component.
 
 ## Repository Structure
 
-├── hardware/         Altium project, schematics, PCB and libraries
-├── outputs/
-│   ├── gerbers/      Gerber and drill files (zip)
-│   ├── bom/          Bill of materials
-│   ├── schematic.pdf
-│   └── drc_report.html
+├── hardware/         Altium project, schematics, PCB and libraries\
+├── outputs/\
+│   ├── gerbers/      Gerber and drill files (zip)\
+│   ├── bom/          Bill of materials\
+│   ├── schematic.pdf\
+│   └── drc_report.html\
 └── docs/images/      Renders and layout screenshots
 
 
