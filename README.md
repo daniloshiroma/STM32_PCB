@@ -2,7 +2,7 @@
 
 A compact 4-layer STM32 development board with USB, SWD programming, a GPIO breakout and an on-board IMU, designed in Altium Designer.
 
-![3D render of the board](docs/images/3D_View.png)
+![3D render of the board](docs/3D_View.png)
 
 ## Overview
 
@@ -27,16 +27,16 @@ The original design and concept are Phil's. This repository is my own build of i
 ## Board Views
 
 ### Full layout (all layers)
-![Full layout](docs/images/FullView.png)
+![Full layout](docs/FullView.png)
 
 ### Layer stackup
 
 | Layer | Purpose | Image |
 |---|---|---|
-| Layer 1 (Top) | Components and signal routing | ![Top](docs/images/Layer_1.png) |
-| Layer 2 | [Ground plane] | ![Layer 2](docs/images/Layer_2.png) |
-| Layer 3 | [Ground plane] | ![Layer 3](docs/images/Layer_3.png) |
-| Layer 4 (Bottom) | Power routing and signals | ![Bottom](docs/images/Layer_4.png) |
+| Layer 1 (Top) | Components and signal routing | ![Top](docs/Layer_1.png) |
+| Layer 2 | [Ground plane] | ![Layer 2](docs/Layer_2.png) |
+| Layer 3 | [Ground plane] | ![Layer 3](docs/Layer_3.png) |
+| Layer 4 (Bottom) | Power routing and signals | ![Bottom](docs/Layer_4.png) |
 
 ## Design Notes
 
@@ -80,7 +80,7 @@ These violations are negligible due to internal design in the IMU Component.
 ## How to Open
 
 1. Install Altium Designer 26.12.2 or newer.
-2. Open `hardware/[ProjectName].PrjPcb`.
+2. Open `hardware/STM32_PCB.PrjPcb`.
 3. Libraries are included in Altium
 
 ## Manufacturing
